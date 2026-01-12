@@ -1,0 +1,7 @@
+<svg width="180" height="38" viewBox="0 0 180 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="38" height="38" rx="8" fill="#84cc16"/>
+  <path d="M10 28L19 10L28 28" stroke="#18181b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M7 22L15 22L23 7" stroke="#18181b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M15 31L23 16L31 16" stroke="#18181b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="48" y="27" font-family="Nunito, sans-serif" font-size="24" font-weight="700" fill="#18181b">Flow</text>
+</svg>
